@@ -1,0 +1,51 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+*.log
+
+# Virtual environments
+venv/
+.env/
+.env.*
+
+# ========================
+# Config local / IDE
+# ========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+
+# ========================
+# Output / Histórico
+# ========================
+output/
+*.sqlite
+*.db
+*.bak
+*.tmp
+
+# ========================
+# Packages / Build
+# ========================
+dist/
+build/
+*.egg-info/
+pip-wheel-metadata/
+__pypackages__/
+
+# ========================
+# Logs
+# ========================
+*.log
